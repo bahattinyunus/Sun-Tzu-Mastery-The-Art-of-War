@@ -23,7 +23,6 @@ Bu döküman, Sun Tzu'un 13 doktrini üzerine kurgulanmış, her güne özel bir
 > *"Zayıflıklarımla savaşmak yerine, güçlü yanlarımı nasıl keskinleştirebilirim?"*
 
 ### Gün 7: Esneklik (Doktrin VII)
-)
 > *"Bugün karşılaştığım engelin etrafından su gibi nasıl dolanabilirim?"*
 
 ### Gün 8: Adaptasyon (Doktrin VIII)
