@@ -55,6 +55,21 @@ Sun Tzu'nun bilgeliği sadece generallere değil, zihninin patronu olmak isteyen
 
 ---
 
+## 🖥️ İnteraktif Stratejik Yönetim Paneli (Web Dashboard)
+
+Sun-Tzu Mastery prensiplerini ve hesaplama araçlarını görsel olarak deneyimlemek için **[İnteraktif Web Kontrol Paneli'ni](dashboard/index.html)** tarayıcınızda açabilirsiniz.
+
+### Dashboard İçeriği:
+- **Taktiksel Simülasyon Motoru (v3.0):** Terminal tabanlı simülatörün zengin görsel arayüzü. Qi (İnovasyon), Savunma (Sistem Sertleştirme) ve Casusluk kararlarınızı canlı olarak simüle edin.
+- **Kaynak Optimizasyonu Hesaplayıcı:** Geliştirme hızı ile maliyet verimliliğini Doktrin II (Zuo Zhan) çerçevesinde ölçün.
+- **Yedi Karşılaştırma Skoru:** Liderlik, Tao, çevre ve lojistik parametrelerini girerek stratejik üstünlük katsayınızı hesaplayın.
+- **Beş Tehlikeli Karakter Kusuru Testi:** Karakterinizdeki zayıflıkları ölçen ve bunlara çözümler öneren interaktif teşhis aracı.
+- **13 Doktrin Kontrol Listesi:** Her doktrin için kişisel hedeflerinizi belirleyin ve ilerlemenizi tarayıcınızda kaydedin (Local Storage destekli).
+
+> **Nasıl Çalıştırılır:** `dashboard/index.html` dosyasını tarayıcınızda çift tıklayarak doğrudan açabilir ve kullanmaya başlayabilirsiniz.
+
+---
+
 ## 🚀 Stratejik Yaşam Metodolojisi (SYMet)
 
 Doktrinleri hayatınıza entegre etmek için şu 5 aşamalı metodolojiyi izleyin:
@@ -197,6 +212,7 @@ Klasik askeri stratejileri modern insanın günlük kaosuna uyarlamak için şu 
 
 ## 📂 Depo Yapısı
 
+- **[dashboard/](dashboard/index.html):** İnteraktif Taktiksel Simülasyon Motoru, hesaplama araçları, karakter testi ve 13 Doktrin yol haritasını barındıran modern web kontrol paneli.
 - **[core/](core/):** Felsefi derinlik, Karakter İnşası, Stoacılık ve Taoizm üzerine manifestolar.
 - **[doctrines/](doctrines/):** 13 ana doktrinin modern bireysel gelişim arenasına uyarlanmış analizleri. Her doktrin kendi içinde bir aydınlanma sürecidir.
 - **[docs/](docs/):** Öğretici notlar, akıl haritaları, referans grafikler ve genişletilmiş alıntılar.
