@@ -231,3 +231,7 @@ Bu depo, bilgiçlik taslamak için değil, "Öğrenmek ve Yanlışlardan Arınma
   <br>
   <sup>"Zayıf görün ama güçlü ol; görünmez ol ama her yerde ol. Zihin su gibi berrak ve akışkan olsun."</sup>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
