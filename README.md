@@ -232,10 +232,12 @@ Bu depo, bilgiçlik taslamak için değil, "Öğrenmek ve Yanlışlardan Arınma
   <sup>"Zayıf görün ama güçlü ol; görünmez ol ama her yerde ol. Zihin su gibi berrak ve akışkan olsun."</sup>
 </div>
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
